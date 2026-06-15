@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+.vscode/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.opendb
+*.ipch
+*.pdb
+*.obj
+*.ilk
+
+# Ignore specific folders
+/branch/KDT4Unreal/
+/branch/ResourcePack/
+
+# Unreal generated folders
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+
+# Unreal packaged builds
+**/Windows/
+**/WindowsNoEditor/
+**/Linux/
+**/Mac/
+
+# Unreal packaged files
+*.exe
+*.pak
+*.ucas
+*.utoc
