@@ -24,7 +24,6 @@ Release/
 **/DerivedDataCache/
 
 # Unreal packaged builds
-**/Windows/
 **/WindowsNoEditor/
 **/Linux/
 **/Mac/
